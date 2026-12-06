@@ -1,2 +1,8 @@
-# sareea-releases
-Sareea download manager - Windows installers and aut-update feed
+# سريع — Sareea Download Manager
+
+ملفات تسطيب برنامج **سريع** للويندوز، ومنها البرنامج بيعرف إن فيه تحديث جديد.
+
+- آخر نسخة: [`Sareea-Setup-1.2.0.exe`](Sareea-Setup-1.2.0.exe)
+- `latest.json`: البرنامج بيقراه كل 6 ساعات عشان يشوف فيه نسخة أحدث، وبيتأكد من SHA-256 بتاع الملف قبل ما يسطّبه.
+
+الـ repo ده فيه ملفات التسطيب بس، مش الكود.
