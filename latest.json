@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.5.1.exe",
-  "sha256": "75cd7a6fd621e3845650825393e7915862f4445ebe4711af168d17ab659828e5",
-  "size": 83999653,
-  "notes": "• إصلاح: علامة \"يشتغل لوحده مع تشغيل الويندوز\" كانت بتتشال بعد الحفظ",
-  "date": "2026-12-06T17:26:19.764Z"
+  "version": "1.5.2",
+  "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.5.2.exe",
+  "sha256": "805585254298903b791d623771bb89ac078ad34da94ebeb3edde20ee7be35855",
+  "size": 83993262,
+  "notes": "• فيسبوك: تحميل الفيديوهات من الصفحة الرئيسية ونتائج البحث وصفحات البروفايل، مش بس من الريلز\n• نفس الحاجة لإنستجرام وX وتيك توك لما الفيديو يكون جوه بوست",
+  "date": "2026-12-07T21:20:29.487Z"
 }
