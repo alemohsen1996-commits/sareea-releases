@@ -1,8 +1,22 @@
 {
-  "version": "1.7.1",
+  "version": "1.8.0",
   "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.7.1.exe",
   "sha256": "e37ee8851b35cd4221d49457400cb5298e5453f40d8930d19fd60429632f28db",
   "size": 74897905,
-  "notes": "• تجهيز للتحديث الكبير الجاي: البرنامج بقى يقدر ينزّل التحديثات الكبيرة على أجزاء ويتأكد إنها سليمة",
-  "date": "2026-12-09T23:40:47.631Z"
+  "parts": [
+    {
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.8.0.exe.001",
+      "size": 99614720,
+      "sha256": "b5005954f887812cede08c468616b74522fc506a5208ff10fa2db3e8615794c8"
+    },
+    {
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.8.0.exe.002",
+      "size": 5464770,
+      "sha256": "56fb6c2cb9137a155eb71ffea54b6092b867cbd89aad591c59ac203a7b07c04d"
+    }
+  ],
+  "fullSha256": "665cfac48e32caacb137fbacb75060f7fc5253973260734dca230cd738d04db7",
+  "fullSize": 105079490,
+  "notes": "• البرنامج اتنقل لمحرّك أحدث وأأمن (Electron 45)\n• التحديث بقى بينزل على أجزاء ويتأكد إن كل جزء سليم",
+  "date": "2026-12-09T23:49:26.317Z"
 }
