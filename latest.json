@@ -1,22 +1,22 @@
 {
-  "version": "1.8.1",
+  "version": "1.9.0",
   "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.7.1.exe",
   "sha256": "e37ee8851b35cd4221d49457400cb5298e5453f40d8930d19fd60429632f28db",
   "size": 74897905,
   "parts": [
     {
-      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.8.1.exe.001",
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.0.exe.001",
       "size": 99614720,
-      "sha256": "8b0fe899703f37f2a2aa56d9db68ae198569103ecbdde5287957629cc0ab014e"
+      "sha256": "d1f0617902d7fc09d8d4d9c0b092540206f350e7c5e4bc40cbdf4354dae5f02d"
     },
     {
-      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.8.1.exe.002",
-      "size": 5514913,
-      "sha256": "785b38e48b04a3f2731227e8f5f5469f778e1873f645ff7aec05c20d677a58c7"
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.0.exe.002",
+      "size": 5524241,
+      "sha256": "e112ca2f4f9d09cffb4b4717d8d56c61e4d6bef9aead12b625a4f781c1e9a23e"
     }
   ],
-  "fullSha256": "3678fe039367371b6ff1f7e756a134deb31bd7bb340ad3220e0cc6438dd1d2a4",
-  "fullSize": 105129633,
-  "notes": "• إصلاح: المواقع اللي بتسمح بعدد قليل من الاتصالات — التحميل بقى يكمّل بالعدد المسموح بدل ما يقف أو يفشل\n• إصلاح: النت الضعيف اللي بيقطع كتير مبقاش يوقّف تحميل الملفات الكبيرة\n• زرار الإيقاف بقى بيستجيب فوراً حتى لو البرنامج بيحاول يعيد الاتصال\n• تحديث أمان لمحرّك البرنامج (Electron 45.7)",
-  "date": "2026-12-16T01:46:46.939Z"
+  "fullSha256": "76da86597fa726fa0740a6641d952ce0ca6da0714d1de431739cfb6def7e7e19",
+  "fullSize": 105138961,
+  "notes": "• يوتيوب: البرنامج بقى يساعد أداة الفيديو تجيب كل الجودات المتاحة، من غير تنزيل أي حاجة زيادة",
+  "date": "2026-12-16T12:19:17.409Z"
 }
