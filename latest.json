@@ -1,22 +1,22 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.7.1.exe",
   "sha256": "e37ee8851b35cd4221d49457400cb5298e5453f40d8930d19fd60429632f28db",
   "size": 74897905,
   "parts": [
     {
-      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.0.exe.001",
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.1.exe.001",
       "size": 99614720,
-      "sha256": "d1f0617902d7fc09d8d4d9c0b092540206f350e7c5e4bc40cbdf4354dae5f02d"
+      "sha256": "e923e4a7e0d6df2f0200f4d07f288d94a1bc7a564e6597991fabbcbdf488392d"
     },
     {
-      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.0.exe.002",
-      "size": 5524241,
-      "sha256": "e112ca2f4f9d09cffb4b4717d8d56c61e4d6bef9aead12b625a4f781c1e9a23e"
+      "url": "https://github.com/alemohsen1996-commits/sareea-releases/raw/main/Sareea-Setup-1.9.1.exe.002",
+      "size": 5552279,
+      "sha256": "d17c2b62adc46b730dcb35ffdf9eec2f34eb7060f12eccda517db8c8c1cdaab3"
     }
   ],
-  "fullSha256": "76da86597fa726fa0740a6641d952ce0ca6da0714d1de431739cfb6def7e7e19",
-  "fullSize": 105138961,
-  "notes": "• يوتيوب: البرنامج بقى يساعد أداة الفيديو تجيب كل الجودات المتاحة، من غير تنزيل أي حاجة زيادة",
-  "date": "2026-12-16T12:19:17.409Z"
+  "fullSha256": "6ed9a940a1adda8b896eac6c35c708055f600c5793cf9a37544f46a29d04cf59",
+  "fullSize": 105166999,
+  "notes": "• إصلاح: لو ffmpeg متسطّب والموقع مرجّعش الجودة المطلوبة، البرنامج بقى يقولك تحدّث yt-dlp أو تختار جودة تانية بدل ما يطلب منك ffmpeg تاني\n• تحديث أمان لمحرّك البرنامج (Electron 45.8.2)",
+  "date": "2026-12-23T01:41:39.910Z"
 }
